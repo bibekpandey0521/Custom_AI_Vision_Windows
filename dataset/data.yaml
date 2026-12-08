@@ -1,0 +1,12 @@
+path: D:/Custom_AI_Vision_Windows/dataset
+
+train: images/train
+val: images/valid
+
+nc: 4
+
+names:
+  0: headphones
+  1: laptop
+  2: mobile_phone
+  3: person
